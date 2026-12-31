@@ -101,7 +101,7 @@ Además, probé manualmente el producto y confirmé que el recorrido de requisit
 
 ## Alcance y siguiente etapa
 
-CareerOps funciona localmente, guarda datos y tiene un recorrido revisado por su usuario. El repositorio sigue privado; los enlaces a código y CI requieren acceso. No hay una demo pública, cuentas múltiples ni despliegue remoto.
+CareerOps funciona localmente, guarda datos y tiene un recorrido revisado por su usuario. El repositorio es público para revisión de código y CI; no hay una demo hospedada, cuentas múltiples ni despliegue remoto.
 
 La siguiente etapa propuesta es probarlo con otra persona, observar dónde necesita ayuda y registrar los resultados. Antes de un piloto remoto se necesitarían autenticación, autorización, respaldos y un diseño de despliegue. La experiencia con LLM, AWS, MCP y sistemas regulados pertenece a futuros proyectos, no a las capacidades entregadas por este prototipo.
 
