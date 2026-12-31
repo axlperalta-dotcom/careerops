@@ -17,7 +17,7 @@ Definí requisitos y validé la experiencia de uso de una aplicación local desa
 - El proyecto incorpora 28 pruebas de datos y validación y 6 pruebas de navegador, con comprobaciones automáticas en GitHub Actions verificadas en el commit `07b414b`.
 
 **Tecnologías del proyecto:** TypeScript, React, Next.js, Node.js, Drizzle, PGlite, Vitest y Playwright.  
-**Repositorio:** https://github.com/axlperalta-dotcom/careerops — privado; demostración local disponible.
+**Repositorio:** https://github.com/axlperalta-dotcom/careerops — público; demostración local disponible.
 
 ## English · Short version
 
@@ -34,8 +34,8 @@ Defined requirements and validated the user experience of an AI-assisted local a
 - The project includes 28 data and validation tests and 6 browser tests, with GitHub Actions checks verified at commit `07b414b`.
 
 **Project technologies:** TypeScript, React, Next.js, Node.js, Drizzle, PGlite, Vitest and Playwright.  
-**Repository:** https://github.com/axlperalta-dotcom/careerops — private; local walkthrough available.
+**Repository:** https://github.com/axlperalta-dotcom/careerops — public; local walkthrough available.
 
 ## Antes de enviarlo
 
-Usa afirmaciones que puedas explicar con tus propias palabras. La ejecución automática fue preparada con asistencia de IA; no se atribuye autoría manual de toda la programación ni de las pruebas. Mientras el repositorio sea privado, el enlace no permite que una persona externa revise el código sin acceso. Puedes mostrar el caso de estudio y realizar una demo local.
+Usa afirmaciones que puedas explicar con tus propias palabras. La ejecución automática fue preparada con asistencia de IA; no se atribuye autoría manual de toda la programación ni de las pruebas. El repositorio es público y permite revisar código, pruebas y ejecuciones de CI directamente en GitHub; además puedes mostrar el caso de estudio y realizar una demo local.
