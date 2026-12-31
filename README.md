@@ -4,7 +4,7 @@ Organizador personal de vacantes, proyectos y evidencias para construir un porta
 
 [**Ver el caso de estudio con capturas**](docs/portafolio/README.md) · [Texto para CV](docs/portafolio/CV.md) · [Guion de entrevista](docs/portafolio/ENTREVISTA.md)
 
-**Estado: prototipo local funcional, de un solo usuario. Repositorio privado.** No tiene autenticación ni está preparado para exponerse a Internet. La primera versión permite probar el producto antes de contratar infraestructura o incorporar IA.
+**Estado: prototipo local funcional, de un solo usuario. Repositorio público de portafolio.** No tiene autenticación ni está preparado para exponerse a Internet. La primera versión permite probar el producto antes de contratar infraestructura o incorporar IA.
 
 ## Qué puedes hacer
 
